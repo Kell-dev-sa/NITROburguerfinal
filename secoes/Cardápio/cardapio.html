@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title></title>Cardápio
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nitro Burguer - Hambúrguers artesanais - Loja e delivery em Formosa GO">
+    <meta name="keywords" content="hambúrguer artesanal, Nitro Burguer, delivery, lanchonete">
+    <meta name="author" content="Kevellyn Cruz Silva">
+    <link rel="icon" href="../../imagens/logo.png">
+    <link rel='stylesheet' type='text/css' href="../../bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel='stylesheet' type='text/css' href="../../meucss/css.css">
+    <link rel='stylesheet' type='text/css' href="csscard.css">
+    <link rel='stylesheet' href="../../bootstrap-icons-1.13.1/bootstrap-icons.css">
+    <script src='../../bootstrap-5.3.8-dist/js/bootstrap.bundle.js'></script>
+</head>
+
+<body>
+
+    <header >
+<article style="height: 215px;" class=" z-0 border-bottom border-primary position-absolute d-none d-md-block top-0 start-0 w-100 ">
+    <img src="../../imagens/header.png" alt="imagem preta com fuamaça azul"
+         class="w-100 h-100 object-fit-cover">
+</article>
+<article style="height: 180px;" class=" z-0  border-bottom border-primary position-absolute d-block d-md-none top-0 start-0 w-100 ">
+    <img src="../../imagens/header.png" alt="imagem preta com fumaça azul"
+         class="w-100 h-100 object-fit-cover">
+</article>
+
+    <nav id="header" class="navbar navbar-expand-md ">
+<button id="botoes" type="button" class="  btn  d-none d-md-block m-3 " data-bs-toggle="modal" data-bs-target="#exampleModal" ><i style="font-size: 150%;" class="bi bi-bag text-light"></i></button>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <article class="modal-dialog modal-lg ">
+    <article class="modal-content">
+      <div class="modal-header border-0">
+        
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <article class="modal-body d-flex align-items-center flex-column">
+        Sua sacola está vazia no momento :(
+        <button type="button" class="btn  w-50 text-primary m-3 link-underline-primary" data-bs-dismiss="modal"><a href="../../secoes/Cardápio/cardapio.html"> Ir para o Cardápio</a></button>
+      </article>
+      <article class="modal-footer justify-content-center">
+        <button  type="button" class="btn btn-primary"><a class="text-light link-underline-primary" href="../../secoes/Pedidos/pedidos.html"> Fazer pedido</a></button>
+      </article>
+    </article>
+  </article>
+</div>
+
+
+  <div style="width: 100%;" class=" d-flex flex-row flex-md-column align-items-center justify-content-between ">
+          <button id="botoes" style="font-size: 150%;" class="btn d-md-none m-2 " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight"><i class="bi bi-list text-light"></i></button>
+
+    <a class="navbar-brand mx-auto" href="../../index.html">
+      <img style="width: 100px; " src="../../imagens/logo.png" alt="Logo NitroBurguer">
+    </a>
+    
+</article>
+
+    <article class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+   
+  <div class="offcanvas-header">
+    <div class="z-n1 position-absolute d-block d-md-none top-0 start-0 w-80 h-20">
+    <img src="../../imagens/fundomenu.png" alt="fundo azul com desenhos de produtos de lanchonete"
+         class="w-100 h-100 object-fit-cover">
+</div>
+    <h5 class="offcanvas-title text-light" id="offcanvasRightLabel">Menu</h5>
+    <button  id="bot" type="button" class="btn-close " data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <article class="offcanvas-body">
+    <ul id="cat" class="navbar-nav text-center">
+
+        <li  class="nav-item">
+          <a  class="nav-link active text-light" href="../../index.html">Início</a>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link active text-light" href="../../secoes/Pedidos/pedidos.html">Pedidos</a>
+        </li>
+
+        <li  class="nav-item">
+          <a class="nav-link active text-light" href="../../secoes/Atendimento/atendimento.html">Atendimento</a>
+        </li>
+
+        <li style="background-color: rgb(0, 0, 166);" class="nav-item">
+          <a class="nav-link active text-light" href="../../secoes/Cardápio/cardapio.html">Cardápio</a>
+        </li>
+
+        <li class="nav-item d-block d-md-none">
+          <a class="nav-link active text-light" href="../../secoes/Cupons/cupons.html">Cupons</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active text-light" href="../../secoes/ajuda/ajuda.html">Ajuda</a>
+        </li>
+
+      </ul>
+    </article>
+    </article>
+ <button id="botoes" type="button" class="  btn  d-block d-md-none m-2" data-bs-toggle="modal" data-bs-target="#exampleModal" ><i style="font-size: 150%;" class="bi bi-bag text-light"></i></button>
+<article class="d-flex flex-column">
+</div>
+ <button id="botoes" type="button" class="  btn  d-none d-md-block m-3"><a href="../../secoes/Cupons/cupons.html"><i style="font-size: 150%;" class="bi bi-ticket text-light"></i></a></button>
+</nav>
+
+    </header>
+
+ <main>
+  <article class=" z-n1 position-absolute w-100 h-100 ">
+    <img src="../../imagens/fundogeral.jpeg" id="fundo" alt="fundo azul com imagens de sanduiches e refrigerantes "
+         class=" object-fit-cover">
+</article>
+    <section>
+      
+
+<article class="text-bg-primary">
+    <h3 class="text-light m-5"> Sanduíches </h3>
+</article>
+
+<div class="d-flex flex-wrap gap-3 ali d-flex align-items-center justify-content-center">
+
+<article class="card mb-3 text-bg-dark rounded-5 " style="width: 540px;  ">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/byd.png.png" class="img-fluid rounded-start " alt=" Sanduiche BYD">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Burguer BYD</h5>
+        <p class="card-text">Pão, Queijo Chedder, 2 Ovos, Anéis de cebola, Azeitona, Tomate, Picles, Maionese.</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 " style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/landau.png.png" class="img-fluid rounded-start " alt="Sanduiche Landau">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Burguer Landau</h5>
+        <p class="card-text">Pão, 2 Queijo Chedder, 2 Carnes, Tomate, Alface, Maionese.</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 " style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/impala.png.png" class="img-fluid rounded-start " alt="Sanduiche Impala">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Burguer Impala</h5>
+        <p class="card-text">Pão, 3 Queijo Chedder, 3 Carnes, Cebola Roxa, Maionese.</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 " style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/kwid.png.png" class="img-fluid rounded-start " alt="Sanduiche Kwid">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Burguer Kwid</h5>
+        <p class="card-text">Pão, Queijo Chedder, Cebola Roxa, Tomate, 2 Ovos, Maionese.</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 " style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/opala.png.png" class="img-fluid rounded-start " alt="Sanduiche Opala">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Burguer Opala</h5>
+        <p class="card-text">Pão, Queijo Chedder, Frango, Tomate, Alface, Anéis de Cebola Maionese.</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 " style="max-width: 540px; ">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/uno.png.png" class="img-fluid rounded-start " alt="Sanduiche Uno">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Burguer Uno</h5>
+        <p class="card-text">Pão, Queijo Chedder, Carnes, Picles, Cebola Roxa, Alface, Maionese.</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+</div>
+
+<article class="text-bg-primary">
+<h3 class="text-light m-5">Adicionais</h3>
+</article>
+<div class="d-flex flex-wrap gap-3 d-flex align-items-center justify-content-center">
+
+<article class="card text-bg-dark rounded-5" style="width: 18rem;">
+  <article class="d-flex justify-content-center align-items-center">
+  <img src="../../imagens/carne.png" class="card-img-top  " style="width: 120px;" alt="hambúrguer de carne ">
+  </article>
+  <article class="card-body">
+    <h5 class="card-title  d-flex justify-content-center">Carne </h5>
+  </article>
+</article>
+
+<article class="card text-bg-dark rounded-5" style="width: 18rem;">
+    <article class="d-flex justify-content-center align-items-center">
+  <img src="../../imagens/queijo.png" class="card-img-top  d-flex justify-content-center " style="width: 100px;" alt="queijo cheddar ">
+    </article>
+  <article class="card-body">
+    <h5 class="card-title  d-flex justify-content-center">Queijo Cheddar </h5>
+  </article>
+</article>
+
+<article class="card text-bg-dark rounded-5" style="width: 18rem;">
+    <article class="d-flex justify-content-center align-items-center">
+  <img src="../../imagens/frango.png" class="card-img-top  d-flex justify-content-center" style="width: 130px;" alt="hambúrguer de frango empanado ">
+    </article>
+  <article class="card-body">
+    <h5 class="card-title  d-flex justify-content-center">Frango </h5>
+  </article>
+</article>
+
+<article class="card text-bg-dark rounded-5" style="width: 18rem;">
+    <article class="d-flex justify-content-center align-items-center">
+  <img src="../../imagens/tomate.png" class="card-img-top  d-flex justify-content-center" style="width: 170px;" alt="tomate fatiado ">
+    </article>
+  <article class="card-body">
+    <h5 class="card-title  d-flex justify-content-center">Tomate  </h5>
+  </article>
+</article>
+
+<article class="card text-bg-dark rounded-5" style="width: 18rem;">
+    <article class="d-flex justify-content-center align-items-center">
+  <img src="../../imagens/alface.png" class="card-img-top  d-flex justify-content-center" style="width: 100px;" alt="alface">
+    </article>
+  <article class="card-body">
+    <h5 class="card-title  d-flex justify-content-center">Alface </h5>
+  </article>
+</article>
+
+<article class="card text-bg-dark rounded-5" style="width: 18rem;">
+    <article class="d-flex justify-content-center align-items-center">
+  <img src="../../imagens/anel so.png" class="card-img-top  d-flex justify-content-center" style="width: 100px;" alt="anel de cebola ">
+    </article>
+  <article class="card-body">
+    <h5 class="card-title  d-flex justify-content-center">Anéis de cebola </h5>
+  </article>
+</article>
+
+
+
+
+</div>
+<article class="text-bg-primary">
+<h3 class="text-light m-5">Porções</h3>
+</article>
+<div class="d-flex flex-wrap gap-3 d-flex align-items-center justify-content-center">
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img  src="../../imagens/anel pequena.png" class="img-fluid rounded-start  " alt="Porção pequena de anéis de cebola ">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Anéis de Cebola </h5>
+        <p class="card-text d-flex justify-content-center text-primary">Porção Pequena</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/anel grande.png" class="img-fluid rounded-start " alt="porção grande de anéis de cebola ">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Anéis de Cebola </h5>
+        <p class="card-text d-flex justify-content-center text-primary">Porção Grande</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/bt pequena.png" class="img-fluid rounded-start " alt="porção pequena de batatas fritas ">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Batata Frita </h5>
+        <p class="card-text d-flex justify-content-center text-primary">Porção pequena</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/bt grande.png" class="img-fluid rounded-start " alt="porção grande de batatas fritas ">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Batata Frita </h5>
+        <p class="card-text d-flex justify-content-center text-primary">Porção Grande</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+</div>
+
+<article class="text-bg-primary">
+<h3 class="text-light m-3">Bebidas</h3>
+</article>
+<h5 class="text-light m-5"> Refrigerante Latas</h5>
+<div class="d-flex flex-wrap gap-3 d-flex align-items-center justify-content-center">
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img  src="../../imagens/lata coca.png" class="img-fluid rounded-start w-50" alt="Refrigerante lata Coca Cola">
+    </article>
+    <article class="col-8">
+      <article class="card-body w-100">
+        <h5 class="card-title d-flex justify-content-center">Coca Cola </h5>
+        <p class="card-text d-flex justify-content-center text-primary">350 ml</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 100px;" src="../../imagens/lata coca zero.png" class="img-fluid rounded-start " alt="Refrigerante lata Coca Cola Zero">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Coca Cola Zero</h5>
+        <p class="card-text d-flex justify-content-center text-primary">350 ml</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/lata laranja.png" class="img-fluid rounded-start " alt="Refrigerante lata Fanta Laranja">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Fanta Laranja </h5>
+        <p class="card-text d-flex justify-content-center text-primary">350 ml</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 100px ;" src="../../imagens/lata uva.png" class="img-fluid rounded-start " alt="Refrigerante lata Fanta Uva">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Fanta Uva</h5>
+        <p class="card-text d-flex justify-content-center text-primary">350 ml</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 120px;" src="../../imagens/lata sprite.png" class="img-fluid rounded-start " alt="Refrigerante lata Sprite">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Sprite</h5>
+        <p class="card-text d-flex justify-content-center text-primary">350 ml</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+</div>
+
+
+<h5 class="text-light m-5"> Refrigerante 2 Litros</h5>
+<div class="d-flex flex-wrap gap-3 d-flex align-items-center justify-content-center">
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/coca.png" class="img-fluid rounded-start " alt="Refrigerante Coca Cola">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Coca Cola</h5>
+        <p class="card-text d-flex justify-content-center text-primary">2 Litros</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/coca zero.png" class="img-fluid rounded-start " alt="Refrigerante Coca Cola Zero">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Coca Cola Zero</h5>
+        <p class="card-text d-flex justify-content-center text-primary">2 Litros</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/laranja.png" class="img-fluid rounded-start " alt="Refrigerante Fanta Laranja">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Fanta Laranja</h5>
+        <p class="card-text d-flex justify-content-center text-primary">2 Litros</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/uva.png" class="img-fluid rounded-start " alt="Refrigerante Fanta Uva">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Fanta Uva</h5>
+        <p class="card-text d-flex justify-content-center text-primary">2 Litros</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100" style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/sprite.png" class="img-fluid rounded-start " alt="Refrigerante Sprite">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Sprite</h5>
+        <p class="card-text d-flex justify-content-center text-primary">2 Litros</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+</div>
+
+<h5 class="text-light m-5"> Refrigerante 1,5 Litros</h5>
+<div class="d-flex flex-wrap gap-3 d-flex align-items-center justify-content-center">
+
+<article class="card mb-3 text-bg-dark rounded-5 w-100 " style="max-width: 540px;">
+  <article class="row g-0">
+    <article class="col-4 d-flex justify-content-center">
+      <img style="width: 250px;" src="../../imagens/kuat.png" class="img-fluid rounded-start " alt="Refrigerante Kuat">
+    </article>
+    <article class="col-8">
+      <article class="card-body ">
+        <h5 class="card-title d-flex justify-content-center">Kuat</h5>
+        <p class="card-text d-flex justify-content-center text-primary">1,5 Litros</p>
+        <article class="d-flex justify-content-center">
+        <p><button id="botoes" type="button" class=" btn btn-primary  " data-bs-toggle="modal" data-bs-target="#exampleModal" >Adicionar a sacola</button> </p>
+        </article>
+      </article>
+    </article>
+  </article>
+</article>
+
+
+    </section>
+
+    <footer class="d-flex flex-column align-items-center border-top border-primary">
+
+     <div style="height: 325px;" class=" z-0 position-absolute  w-100 "> 
+      <img src="../../imagens/header.png" alt="fudo preto com fumaça azul" class="w-100 h-100 object-fit-cover">
+     </div> 
+
+      <img style="width: 100px; height: 100px; margin: 1% 0% 1% 0%;" class="z-1" alt="Logo NitroBurguer" src="../../imagens/logo.png">
+
+            <article class="text-light z-1 mb-4">R. Antônio Dutra, 25 - Centro, Formosa - GO, 73801-200</article>
+
+  <article class="dropdown border-top border-bottom border-primary m-2 p-1">
+  <button style="font-size: 20px;" class="btn text-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Menu
+  </button>
+  <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="../../index.html">Início</a></li>
+            <li><a class="dropdown-item" href="../../secoes/Pedidos/pedidos.html">Pedidos</a></li>
+            <li><a class="dropdown-item" href="../../secoes/Atendimento/atendimento.html">Atendimento</a></li>
+            <li><a class="dropdown-item" href="../../secoes/Cardápio/cardapio.html">Cardápio</a></li>
+            <li><a class="dropdown-item" href="../../secoes/Cupons/cupons.html">Cupons</a></li>
+            <li><a class="dropdown-item" href="../../secoes/ajuda/ajuda.html">Ajuda</a></li>
+  </ul>
+</article>
+
+      <article class="d-flex flex-row z-1">
+         <a class="m-3" href="https://l.instagram.com/?u=https%3A%2F%2Fwa.me%2F556196998841%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnE1iNv8VIGnj3d7opbedhDbfVZQnjFWi0l7YmTS-lBpnNQLU4naXHkr9SX6E_aem_s7KnqBjZ7DkpM42_HKEGQA&e=AUCe33DKGniq2o7_5LbvepFbB6HOmgkhOAsyqBJ5pEWbElnlmawDT2sP6fPNO5feYIwRwaBrsjG9eKuWueq78R0XAxpQiftndPafPJagE-vunOBra6mzJXIvWQ52uYBkb-9_Tus"><i style="font-size: 150%;" class=" bi bi-whatsapp text-light"></i></a>
+         <a class="m-3" href="https://www.instagram.com/nitroburger.br?igsh=aDF6enpta3d6cTR1"><i style="font-size: 150%;" class=" bi bi-instagram text-light"></i></a>
+
+      </article>
+
+    </footer>
+</main>
+</body>
